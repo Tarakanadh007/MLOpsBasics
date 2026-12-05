@@ -1,0 +1,4 @@
+[core]
+    remote = localstore
+['remote "localstore"']
+    url = C:\Users\Public\Tarak\Python_projects\DVC_Remote_Storage
